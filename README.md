@@ -50,6 +50,7 @@ sleep 30
 # Press Ctrl+Z to stop the foreground process
 jobs
 bg
+fg
 
 # Exit
 exit
@@ -72,7 +73,6 @@ MiniShell is an educational project, not a fully POSIX-compliant shell.
 
 - Pipelines currently support only two commands.
 - Job control currently supports single-process jobs; pipeline job control is not yet implemented.
-- The `fg` command and full foreground/background job management are still in development.
 - Command parsing does not fully support quoting, escaping, variable expansion, or command substitution.
 - Signal handling and job tracking are not yet fully race-free.
 
